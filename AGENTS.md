@@ -20,7 +20,7 @@ Maintainer-private context (plans, dates, budgets, other private repos) lives in
 
 ## Working with the maintainer
 - The maintainer works by voice. Keep messages short and phone-readable, and end with numbered yes/no questions. Never ask them to type a path or long text.
-- For anything larger than a small fix, propose the next task and wait for a yes.
+- Do routine, reversible work on your own branch without asking. Wait for a yes before you start a task you were not given, move ToolView past `v: 1`, change a console safety rule, add a runtime dependency, or release: other repos depend on these.
 
 ## Two agents, one repo
 - Claude Code and Codex may both edit.
